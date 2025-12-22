@@ -17,8 +17,8 @@ public class DataRestConfig implements RepositoryRestConfigurer{
 
     private EntityManager entityManager;
 
-    public DataRestConfig(EntityManager theEntityManager) {
-        this.entityManager = theEntityManager;
+    public DataRestConfig(EntityManager entityManager) {
+        this.entityManager = entityManager;
     }
 
 
